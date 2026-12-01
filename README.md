@@ -21,7 +21,7 @@ Text-only today. The vision tower ships in the weights; Tessera does not wire `i
 | KindlingAI recipes | [kindlingai/recipes#56](https://github.com/kindlingai/recipes/pull/56) | `inkling-2-mini/mac-mini-m4/1x/exlr8-tessera` |
 | Tessera model catalog | [kindlingai/tessera-models#3](https://github.com/kindlingai/tessera-models/pull/3) | `bit225` pick for 24 GB Apple Silicon |
 
-The engine pin is the exact tree these numbers were measured on. The same changes are split into the five upstream PRs above. When they land in a Tessera release, this recipe re-pins to that release.
+The engine pin is the exact tree these numbers were measured on. The five upstream PRs above were split from it. When they land in a Tessera release, this recipe re-pins to that release.
 
 ---
 
