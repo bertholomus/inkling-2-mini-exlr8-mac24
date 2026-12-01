@@ -1,0 +1,428 @@
+{
+  "timestamp": "2026-12-01T09:36:31-0800",
+  "model": "inkling-2-mini",
+  "swap_start_mb": 11038.69,
+  "dim1_qa": {
+    "passed": 10,
+    "total": 10,
+    "cases": [
+      {
+        "id": "math_arith",
+        "pass": true,
+        "note": "ok",
+        "ct": 205,
+        "tps": 32.49,
+        "content": "100283"
+      },
+      {
+        "id": "math_algebra",
+        "pass": true,
+        "note": "ok",
+        "ct": 65,
+        "tps": 39.49,
+        "content": "21"
+      },
+      {
+        "id": "word_problem",
+        "pass": true,
+        "note": "ok",
+        "ct": 282,
+        "tps": 33.13,
+        "content": "2 hours.\n\nAt 10:00, the first train has gone 45 min \u00d7 80 km/h = 60 km. The second train gains at 110 \u2212 80 = 30 km/h, so it catches up in 60/30 = 2 hours."
+      },
+      {
+        "id": "factual_cap",
+        "pass": true,
+        "note": "ok",
+        "ct": 53,
+        "tps": 36.67,
+        "content": "Canberra"
+      },
+      {
+        "id": "factual_chem",
+        "pass": true,
+        "note": "ok",
+        "ct": 84,
+        "tps": 32.2,
+        "content": "Tungsten: symbol **W**, atomic number **74**."
+      },
+      {
+        "id": "cs_complexity",
+        "pass": true,
+        "note": "ok",
+        "ct": 105,
+        "tps": 40.22,
+        "content": "O(n log n)"
+      },
+      {
+        "id": "code_python",
+        "pass": true,
+        "note": "ok",
+        "ct": 343,
+        "tps": 40.09,
+        "content": "```python\nfrom math import isqrt\n\ndef is_prime(n: int) -> bool:\n    if n < 2:\n        return False\n    return all(n % i for i in range(2, isqrt(n) + 1))\n```"
+      },
+      {
+        "id": "json_struct",
+        "pass": true,
+        "note": "ok",
+        "ct": 100,
+        "tps": 33.43,
+        "content": "{\"name\":\"Orion\",\"cores\":10,\"ok\":true}"
+      },
+      {
+        "id": "logic_syllogism",
+        "pass": true,
+        "note": "ok",
+        "ct": 471,
+        "tps": 30.42,
+        "content": "Yes. The quix that is a twim is not a razz, so it cannot be a blorp."
+      },
+      {
+        "id": "multilingual",
+        "pass": true,
+        "note": "ok",
+        "ct": 301,
+        "tps": 23.01,
+        "content": "Le renard brun rapide saute par-dessus le chien paresseux"
+      }
+    ]
+  },
+  "dim3_decode": {
+    "code": {
+      "n": 5,
+      "median_tps": 26.21,
+      "mean_tps": 26.68,
+      "min_tps": 24.16,
+      "max_tps": 30.26,
+      "median_accept": 4.1,
+      "samples": [
+        {
+          "tps": 26.21,
+          "acc": 4.1,
+          "med_step_ms": 160.0,
+          "ttft_s": 1.1467,
+          "ct": 256
+        },
+        {
+          "tps": 24.16,
+          "acc": 3.48,
+          "med_step_ms": 147.6,
+          "ttft_s": 0.7768,
+          "ct": 256
+        },
+        {
+          "tps": 27.47,
+          "acc": 4.1,
+          "med_step_ms": 157.2,
+          "ttft_s": 0.7667,
+          "ct": 256
+        },
+        {
+          "tps": 25.28,
+          "acc": 3.79,
+          "med_step_ms": 142.3,
+          "ttft_s": 0.8039,
+          "ct": 256
+        },
+        {
+          "tps": 30.26,
+          "acc": 4.62,
+          "med_step_ms": 158.8,
+          "ttft_s": 0.8315,
+          "ct": 256
+        }
+      ]
+    },
+    "prose": {
+      "n": 5,
+      "median_tps": 20.29,
+      "mean_tps": 19.94,
+      "min_tps": 18.7,
+      "max_tps": 20.31,
+      "median_accept": 2.65,
+      "samples": [
+        {
+          "tps": 20.29,
+          "acc": 2.51,
+          "med_step_ms": 120.1,
+          "ttft_s": 0.7424,
+          "ct": 256
+        },
+        {
+          "tps": 20.07,
+          "acc": 2.92,
+          "med_step_ms": 140.5,
+          "ttft_s": 0.7546,
+          "ct": 256
+        },
+        {
+          "tps": 20.31,
+          "acc": 2.65,
+          "med_step_ms": 120.4,
+          "ttft_s": 0.8574,
+          "ct": 256
+        },
+        {
+          "tps": 20.31,
+          "acc": 2.65,
+          "med_step_ms": 121.1,
+          "ttft_s": 0.7363,
+          "ct": 256
+        },
+        {
+          "tps": 18.7,
+          "acc": 2.49,
+          "med_step_ms": 127.1,
+          "ttft_s": 0.8405,
+          "ct": 256
+        }
+      ]
+    },
+    "structured": {
+      "n": 3,
+      "median_tps": 22.12,
+      "mean_tps": 22.01,
+      "min_tps": 20.14,
+      "max_tps": 23.77,
+      "median_accept": 3.39,
+      "samples": [
+        {
+          "tps": 22.12,
+          "acc": 3.39,
+          "med_step_ms": 157.3,
+          "ttft_s": 1.4077,
+          "ct": 256
+        },
+        {
+          "tps": 23.77,
+          "acc": 3.39,
+          "med_step_ms": 145.4,
+          "ttft_s": 1.0973,
+          "ct": 256
+        },
+        {
+          "tps": 20.14,
+          "acc": 3.1,
+          "med_step_ms": 157.4,
+          "ttft_s": 1.2819,
+          "ct": 256
+        }
+      ]
+    },
+    "math": {
+      "n": 3,
+      "median_tps": 26.47,
+      "mean_tps": 26.82,
+      "min_tps": 26.15,
+      "max_tps": 27.83,
+      "median_accept": 4.16,
+      "samples": [
+        {
+          "tps": 26.15,
+          "acc": 4.03,
+          "med_step_ms": 162.2,
+          "ttft_s": 1.2434,
+          "ct": 256
+        },
+        {
+          "tps": 26.47,
+          "acc": 4.16,
+          "med_step_ms": 161.1,
+          "ttft_s": 1.2383,
+          "ct": 256
+        },
+        {
+          "tps": 27.83,
+          "acc": 4.38,
+          "med_step_ms": 169.3,
+          "ttft_s": 1.0697,
+          "ct": 256
+        }
+      ]
+    },
+    "cjk": {
+      "n": 3,
+      "median_tps": 20.27,
+      "mean_tps": 20.3,
+      "min_tps": 20.21,
+      "max_tps": 20.42,
+      "median_accept": 2.65,
+      "samples": [
+        {
+          "tps": 20.27,
+          "acc": 2.65,
+          "med_step_ms": 127.4,
+          "ttft_s": 0.8552,
+          "ct": 256
+        },
+        {
+          "tps": 20.42,
+          "acc": 2.57,
+          "med_step_ms": 120.4,
+          "ttft_s": 0.7823,
+          "ct": 256
+        },
+        {
+          "tps": 20.21,
+          "acc": 2.67,
+          "med_step_ms": 128.6,
+          "ttft_s": 0.8255,
+          "ct": 256
+        }
+      ]
+    }
+  },
+  "dim3_concurrency": {
+    "C1": {
+      "completed": 1,
+      "requested": 1,
+      "wall_s": 10.73,
+      "total_tokens": 256,
+      "agg_tps": 23.86,
+      "per_user_tps": [
+        25.64
+      ],
+      "median_per_user_tps": 25.64
+    },
+    "C2": {
+      "completed": 2,
+      "requested": 2,
+      "wall_s": 24.74,
+      "total_tokens": 512,
+      "agg_tps": 20.7,
+      "per_user_tps": [
+        12.89,
+        11.51
+      ],
+      "median_per_user_tps": 12.2
+    },
+    "C4": {
+      "completed": 4,
+      "requested": 4,
+      "wall_s": 31.15,
+      "total_tokens": 1024,
+      "agg_tps": 32.87,
+      "per_user_tps": [
+        10.22,
+        8.57,
+        12.78,
+        11.25
+      ],
+      "median_per_user_tps": 10.73
+    },
+    "C6": {
+      "completed": 6,
+      "requested": 6,
+      "wall_s": 47.98,
+      "total_tokens": 1536,
+      "agg_tps": 32.01,
+      "per_user_tps": [
+        9.16,
+        7.45,
+        12.07,
+        10.3,
+        12.07,
+        12.16
+      ],
+      "median_per_user_tps": 11.19
+    }
+  },
+  "dim4_prefix_cache": [
+    {
+      "turn": 1,
+      "pt": 4455,
+      "cached_tokens": 0,
+      "ttft_s": 28.7962,
+      "decode_tps": 17.07
+    },
+    {
+      "turn": 2,
+      "pt": 4459,
+      "cached_tokens": 0,
+      "ttft_s": 27.1859,
+      "decode_tps": 23.03
+    },
+    {
+      "turn": 3,
+      "pt": 4459,
+      "cached_tokens": 0,
+      "ttft_s": 27.7538,
+      "decode_tps": 27.05
+    }
+  ],
+  "dim6_tools": [
+    {
+      "id": "weather_tokyo",
+      "pass": true,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        {
+          "id": "call_6b0f07a20",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": "{\"city\":\"Tokyo\",\"unit\":\"celsius\"}"
+          }
+        }
+      ],
+      "parsed_args": {
+        "city": "Tokyo",
+        "unit": "celsius"
+      },
+      "content_leaked_think": false
+    },
+    {
+      "id": "mortgage_calc",
+      "pass": true,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        {
+          "id": "call_6b0f07a81",
+          "type": "function",
+          "function": {
+            "name": "calculate_mortgage",
+            "arguments": "{\"annual_rate_pct\":6.5,\"principal\":450000,\"years\":30}"
+          }
+        }
+      ],
+      "parsed_args": {
+        "annual_rate_pct": 6.5,
+        "principal": 450000,
+        "years": 30
+      },
+      "content_leaked_think": false
+    }
+  ],
+  "dim2_prefill": {
+    "4K": {
+      "pt": 4715,
+      "ttft_s": 30.2397,
+      "prefill_tps": 155.92,
+      "decode_tps": 23.57
+    },
+    "8K": {
+      "pt": 9395,
+      "ttft_s": 53.1044,
+      "prefill_tps": 176.92,
+      "decode_tps": 19.58
+    },
+    "32K": {
+      "pt": 36976,
+      "ttft_s": 239.0824,
+      "prefill_tps": 154.66,
+      "decode_tps": 15.98,
+      "needle_pass": true,
+      "needle_output": ""
+    }
+  },
+  "dim7_soak": {
+    "duration_s": 100.2,
+    "completed": 18,
+    "errors": 0,
+    "median_per_user_tps": 16.46,
+    "swap_min_mb": 10632.62,
+    "swap_max_mb": 11112.5
+  },
+  "swap_end_mb": 11079.5
+}

@@ -1,0 +1,1 @@
+{"model":"./inkling-2-mini-exlr8-bit225","ctx":262144,"slots":4,"device":{"backend":"metal","name":"Apple M4","integrated":true,"total":19069665280,"free":19069190144},"host":{"total":25769803776,"available":14214512640},"weights":9561597952,"kv":5317001216,"scratch":1073750016,"load_copy":926318592,"need":16878667776,"fits":true,"headroom":2190522368}

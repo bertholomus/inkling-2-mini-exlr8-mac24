@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "model": "./inkling-2-mini-exlr8-bit225",
+  "cases": {
+    "chat_clean": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "no_leaked_tags_in_content",
+          "ok": true,
+          "detail": "clean"
+        },
+        {
+          "name": "expected_content_present",
+          "ok": true,
+          "detail": "found '391'"
+        }
+      ],
+      "failures": []
+    },
+    "forced_tool_call": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "no_leaked_tags_in_content",
+          "ok": true,
+          "detail": "clean"
+        },
+        {
+          "name": "tool_calls_emitted",
+          "ok": true,
+          "detail": "count=2"
+        },
+        {
+          "name": "finish_reason_tool_calls",
+          "ok": true,
+          "detail": "finish_reason='tool_calls'"
+        },
+        {
+          "name": "tool_args_valid_json",
+          "ok": true,
+          "detail": "valid"
+        },
+        {
+          "name": "expected_tool_names",
+          "ok": true,
+          "detail": "seen=['get_weather', 'get_weather'], missing=[]"
+        }
+      ],
+      "failures": []
+    },
+    "sse_stream_clean": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "no_leaked_tags_in_sse_content",
+          "ok": true,
+          "detail": "chunks=37, leaks=0"
+        },
+        {
+          "name": "sse_done_sentinel",
+          "ok": true,
+          "detail": "saw_done=True"
+        }
+      ],
+      "failures": []
+    }
+  }
+}

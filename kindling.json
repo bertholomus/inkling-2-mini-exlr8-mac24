@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "id": "inkling-2-mini-exlr8-tessera-1x-mac-mini-m4",
+  "status": "stable",
+  "title": "Inkling-2-Mini",
+  "variant": "Tessera Metal · EXLR8 bit225, DFlash2 Melded",
+  "summary": "Inkling-2-Mini (26.4B-A3.4B looped MoE, 48 virtual layers) EXLR8 bit225 on a stock 24 GB Apple Mac mini (M4) with native Tessera Metal, 262K FP8 paged context, 4 concurrent slots, and bundled 279 MB melded DFlash2 speculative decoding: 25.4 tok/s code, 20.0 tok/s prose, 20.9 tok/s structured, 27.1 tok/s math, 33.9 tok/s 4-stream aggregate, 157.1 tok/s 4K prefill, and 10/10 known-answer QA (0.036584 KL vs BF16).",
+  "model": "kindlingai/inkling-2-mini-exlr8-bit225",
+  "weights_commit": "13a7cf934dfa21be1c3bc897c76a3bc967bee98f",
+  "hardware": "Mac mini (M4)",
+  "stack": [
+    "Tessera",
+    "Metal",
+    "exlr8",
+    "DFlash2"
+  ],
+  "default_config": "metal-bit225",
+  "configs": [
+    {
+      "id": "metal-bit225",
+      "label": "Metal · EXLR8 bit225 · DFlash2 Melded",
+      "nodes": 1,
+      "decode": {
+        "code": 25.4,
+        "prose": 20.0,
+        "structured": 20.9
+      },
+      "decode_extra": {
+        "math": 27.1,
+        "cjk": 18.4
+      },
+      "decode_prompt_tokens": [47, 62],
+      "prefill": [
+        {
+          "context": 4715,
+          "tps": 157.1
+        },
+        {
+          "context": 9395,
+          "tps": 155.8
+        },
+        {
+          "context": 36976,
+          "tps": 134.3
+        }
+      ],
+      "concurrency": [
+        {
+          "streams": 1,
+          "aggregate_tps": 27.9,
+          "per_stream_tps": 27.9
+        },
+        {
+          "streams": 2,
+          "aggregate_tps": 22.8,
+          "per_stream_tps": 13.3
+        },
+        {
+          "streams": 4,
+          "aggregate_tps": 33.9,
+          "per_stream_tps": 10.6
+        }
+      ],
+      "max_context": 262144,
+      "kv_pool_tokens": 262144,
+      "max_concurrent": 4,
+      "quality": [
+        {
+          "name": "Known-Answer QA (10-task)",
+          "value": "10/10 PASS (19.8–30.2 tok/s)"
+        },
+        {
+          "name": "37K Needle Recall",
+          "value": "PASS (36,976 tok @ 134.3 tok/s)"
+        },
+        {
+          "name": "Quantization vs BF16",
+          "value": "KL 0.036584 · 93.10% (1,362-task eval)"
+        },
+        {
+          "name": "Dialect & Tool Calling",
+          "value": "PASS (dialect-probe 3/3, tools 2/2)"
+        },
+        {
+          "name": "Prefix Cache (Multi-turn)",
+          "value": "100% hit (4,116 tok: 22.60 s → 0.42 s TTFT)"
+        }
+      ],
+      "notes": "Measured 2026-12-01 on a stock 24 GB Apple Mac mini (M4, 120 GB/s, 19.07 GB Metal working set) with Tessera Metal (kindlingai/tessera PRs #1536, #1537, #1538, #1539, #1540) on EXLR8 bit225 (kindlingai/inkling-2-mini-exlr8-bit225@13a7cf93, 95/95 SHA256SUMS verified): --head-dtype q4_0 --kv-dtype fp8 --max-model-len 262144 --kv-cache-tokens 262144 --slots 4 --max-batch-rows 512 --reuse-prefix --draft <model-dir> --spec-adaptive. Single-stream decode values are quiet n=5 streaming pure-decode medians (code 25.36 [21.07–27.92], prose 20.02 [18.66–20.65], structured 20.85 [19.83–21.64], math 27.14 [25.45–29.10], cjk 18.44 [17.59–20.95] tok/s). Concurrency C=1/2/4/6-on-4 mixed workloads achieved 27.90/22.80/33.90/33.28 tok/s aggregate (6/6 OK). Sizing (tesserax size, text-only): weights 9.56 GB, KV 5.32 GB, scratch 1.07 GB, need 16.88 GB <= 19.07 GB (fits: true, headroom +2.19 GB). Multi-turn C=2 soak: 16/16 OK, 0 errors, 0 swap growth. Text-only in Tessera (422 model.visual.* tensors are bundled in the pack; inkling2_vision not yet wired in Tessera)."
+    }
+  ]
+}
