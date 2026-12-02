@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Engine: bertholomus/tessera inkling2-mac24 @ 661c3b40 (see README). Set TESSERAX to the built binary.
+# Engine: bertholomus/tessera inkling2-mac24-v2 @ 8d12f587 (see README). Set TESSERAX to the built binary.
 set -euo pipefail
 
 MODEL_DIR="${MODEL_DIR:-./inkling-2-mini-exlr8-bit225}"
@@ -32,6 +32,8 @@ ARGS=(
   --slots 4
   --max-batch-rows 512
   --reuse-prefix
+  --shape lanes_metal:mrow_simds=2
+  --shape lanes_metal:wide_simds=4
 )
 
 if [[ "$USE_DRAFT" == "1" ]]; then

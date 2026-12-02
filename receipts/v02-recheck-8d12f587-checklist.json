@@ -1,0 +1,428 @@
+{
+  "timestamp": "2026-12-01T22:51:39-0800",
+  "model": "inkling-2-mini",
+  "swap_start_mb": 5685.44,
+  "dim1_qa": {
+    "passed": 10,
+    "total": 10,
+    "cases": [
+      {
+        "id": "math_arith",
+        "pass": true,
+        "note": "ok",
+        "ct": 205,
+        "tps": 41.64,
+        "content": "100283"
+      },
+      {
+        "id": "math_algebra",
+        "pass": true,
+        "note": "ok",
+        "ct": 66,
+        "tps": 48.28,
+        "content": "21"
+      },
+      {
+        "id": "word_problem",
+        "pass": true,
+        "note": "ok",
+        "ct": 284,
+        "tps": 39.33,
+        "content": "2 hours"
+      },
+      {
+        "id": "factual_cap",
+        "pass": true,
+        "note": "ok",
+        "ct": 53,
+        "tps": 42.65,
+        "content": "Canberra"
+      },
+      {
+        "id": "factual_chem",
+        "pass": true,
+        "note": "ok",
+        "ct": 84,
+        "tps": 34.1,
+        "content": "Tungsten: symbol **W**, atomic number **74**."
+      },
+      {
+        "id": "cs_complexity",
+        "pass": true,
+        "note": "ok",
+        "ct": 105,
+        "tps": 44.68,
+        "content": "O(n log n)"
+      },
+      {
+        "id": "code_python",
+        "pass": true,
+        "note": "ok",
+        "ct": 383,
+        "tps": 47.1,
+        "content": "```python\nfrom math import isqrt\n\ndef is_prime(n: int) -> bool:\n    if n < 2:\n        return False\n    for i in range(2, isqrt(n) + 1):\n        if n % i == 0:\n "
+      },
+      {
+        "id": "json_struct",
+        "pass": true,
+        "note": "ok",
+        "ct": 101,
+        "tps": 39.2,
+        "content": "{\"name\":\"Orion\",\"cores\":10,\"ok\":true}"
+      },
+      {
+        "id": "logic_syllogism",
+        "pass": true,
+        "note": "ok",
+        "ct": 474,
+        "tps": 38.46,
+        "content": "Yes. The quix that is a twim is not a razz, so it cannot be a blorp."
+      },
+      {
+        "id": "multilingual",
+        "pass": true,
+        "note": "ok",
+        "ct": 321,
+        "tps": 32.54,
+        "content": "Le renard brun rapide saute par-dessus le chien paresseux"
+      }
+    ]
+  },
+  "dim3_decode": {
+    "code": {
+      "n": 5,
+      "median_tps": 41.01,
+      "mean_tps": 40.56,
+      "min_tps": 38.05,
+      "max_tps": 43.64,
+      "median_accept": 4.23,
+      "samples": [
+        {
+          "tps": 38.05,
+          "acc": 4.23,
+          "med_step_ms": 125.1,
+          "ttft_s": 0.9159,
+          "ct": 256
+        },
+        {
+          "tps": 41.25,
+          "acc": 4.7,
+          "med_step_ms": 119.4,
+          "ttft_s": 0.5951,
+          "ct": 256
+        },
+        {
+          "tps": 38.85,
+          "acc": 3.91,
+          "med_step_ms": 95.7,
+          "ttft_s": 0.6003,
+          "ct": 256
+        },
+        {
+          "tps": 41.01,
+          "acc": 4.1,
+          "med_step_ms": 95.9,
+          "ttft_s": 0.5907,
+          "ct": 256
+        },
+        {
+          "tps": 43.64,
+          "acc": 4.54,
+          "med_step_ms": 102.4,
+          "ttft_s": 0.5749,
+          "ct": 256
+        }
+      ]
+    },
+    "prose": {
+      "n": 5,
+      "median_tps": 26.52,
+      "mean_tps": 27.37,
+      "min_tps": 25.98,
+      "max_tps": 29.84,
+      "median_accept": 2.57,
+      "samples": [
+        {
+          "tps": 26.52,
+          "acc": 2.47,
+          "med_step_ms": 87.4,
+          "ttft_s": 0.6165,
+          "ct": 256
+        },
+        {
+          "tps": 26.31,
+          "acc": 2.57,
+          "med_step_ms": 93.8,
+          "ttft_s": 0.627,
+          "ct": 256
+        },
+        {
+          "tps": 29.84,
+          "acc": 2.7,
+          "med_step_ms": 87.0,
+          "ttft_s": 0.5704,
+          "ct": 256
+        },
+        {
+          "tps": 28.22,
+          "acc": 2.76,
+          "med_step_ms": 89.8,
+          "ttft_s": 0.6252,
+          "ct": 256
+        },
+        {
+          "tps": 25.98,
+          "acc": 2.42,
+          "med_step_ms": 88.4,
+          "ttft_s": 0.5945,
+          "ct": 256
+        }
+      ]
+    },
+    "structured": {
+      "n": 3,
+      "median_tps": 32.13,
+      "mean_tps": 32.39,
+      "min_tps": 31.39,
+      "max_tps": 33.65,
+      "median_accept": 3.06,
+      "samples": [
+        {
+          "tps": 31.39,
+          "acc": 3.06,
+          "med_step_ms": 96.3,
+          "ttft_s": 0.8716,
+          "ct": 256
+        },
+        {
+          "tps": 32.13,
+          "acc": 3.06,
+          "med_step_ms": 88.0,
+          "ttft_s": 1.063,
+          "ct": 256
+        },
+        {
+          "tps": 33.65,
+          "acc": 3.63,
+          "med_step_ms": 107.6,
+          "ttft_s": 0.8948,
+          "ct": 256
+        }
+      ]
+    },
+    "math": {
+      "n": 3,
+      "median_tps": 39.43,
+      "mean_tps": 39.02,
+      "min_tps": 38.11,
+      "max_tps": 39.52,
+      "median_accept": 4.31,
+      "samples": [
+        {
+          "tps": 38.11,
+          "acc": 4.1,
+          "med_step_ms": 109.9,
+          "ttft_s": 0.9142,
+          "ct": 256
+        },
+        {
+          "tps": 39.52,
+          "acc": 4.31,
+          "med_step_ms": 114.2,
+          "ttft_s": 0.9097,
+          "ct": 256
+        },
+        {
+          "tps": 39.43,
+          "acc": 4.46,
+          "med_step_ms": 120.8,
+          "ttft_s": 0.9244,
+          "ct": 256
+        }
+      ]
+    },
+    "cjk": {
+      "n": 3,
+      "median_tps": 27.25,
+      "mean_tps": 27.84,
+      "min_tps": 27.19,
+      "max_tps": 29.07,
+      "median_accept": 2.57,
+      "samples": [
+        {
+          "tps": 27.25,
+          "acc": 2.57,
+          "med_step_ms": 91.1,
+          "ttft_s": 0.6782,
+          "ct": 256
+        },
+        {
+          "tps": 27.19,
+          "acc": 2.37,
+          "med_step_ms": 85.7,
+          "ttft_s": 0.6611,
+          "ct": 256
+        },
+        {
+          "tps": 29.07,
+          "acc": 2.73,
+          "med_step_ms": 89.4,
+          "ttft_s": 0.6121,
+          "ct": 256
+        }
+      ]
+    }
+  },
+  "dim3_concurrency": {
+    "C1": {
+      "completed": 1,
+      "requested": 1,
+      "wall_s": 6.93,
+      "total_tokens": 256,
+      "agg_tps": 36.96,
+      "per_user_tps": [
+        40.17
+      ],
+      "median_per_user_tps": 40.17
+    },
+    "C2": {
+      "completed": 2,
+      "requested": 2,
+      "wall_s": 15.79,
+      "total_tokens": 512,
+      "agg_tps": 32.43,
+      "per_user_tps": [
+        20.78,
+        17.57
+      ],
+      "median_per_user_tps": 19.18
+    },
+    "C4": {
+      "completed": 4,
+      "requested": 4,
+      "wall_s": 23.97,
+      "total_tokens": 1024,
+      "agg_tps": 42.73,
+      "per_user_tps": [
+        11.86,
+        10.87,
+        14.08,
+        13.83
+      ],
+      "median_per_user_tps": 12.84
+    },
+    "C6": {
+      "completed": 6,
+      "requested": 6,
+      "wall_s": 35.84,
+      "total_tokens": 1536,
+      "agg_tps": 42.86,
+      "per_user_tps": [
+        14.45,
+        9.28,
+        13.71,
+        14.23,
+        20.03,
+        15.14
+      ],
+      "median_per_user_tps": 14.34
+    }
+  },
+  "dim4_prefix_cache": [
+    {
+      "turn": 1,
+      "pt": 4455,
+      "cached_tokens": 0,
+      "ttft_s": 23.7558,
+      "decode_tps": 27.55
+    },
+    {
+      "turn": 2,
+      "pt": 4459,
+      "cached_tokens": 4391,
+      "ttft_s": 0.9226,
+      "decode_tps": 27.14
+    },
+    {
+      "turn": 3,
+      "pt": 4459,
+      "cached_tokens": 4395,
+      "ttft_s": 0.6467,
+      "decode_tps": 28.74
+    }
+  ],
+  "dim6_tools": [
+    {
+      "id": "weather_tokyo",
+      "pass": true,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        {
+          "id": "call_6b0fc14f0",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": "{\"city\":\"Tokyo\",\"unit\":\"celsius\"}"
+          }
+        }
+      ],
+      "parsed_args": {
+        "city": "Tokyo",
+        "unit": "celsius"
+      },
+      "content_leaked_think": false
+    },
+    {
+      "id": "mortgage_calc",
+      "pass": true,
+      "finish_reason": "tool_calls",
+      "tool_calls": [
+        {
+          "id": "call_6b0fc1531",
+          "type": "function",
+          "function": {
+            "name": "calculate_mortgage",
+            "arguments": "{\"annual_rate_pct\":6.5,\"principal\":450000,\"years\":30}"
+          }
+        }
+      ],
+      "parsed_args": {
+        "annual_rate_pct": 6.5,
+        "principal": 450000,
+        "years": 30
+      },
+      "content_leaked_think": false
+    }
+  ],
+  "dim2_prefill": {
+    "4K": {
+      "pt": 4715,
+      "ttft_s": 22.5924,
+      "prefill_tps": 208.7,
+      "decode_tps": 41.68
+    },
+    "8K": {
+      "pt": 9395,
+      "ttft_s": 45.9009,
+      "prefill_tps": 204.68,
+      "decode_tps": 25.79
+    },
+    "32K": {
+      "pt": 36976,
+      "ttft_s": 214.786,
+      "prefill_tps": 172.15,
+      "decode_tps": 17.59,
+      "needle_pass": true,
+      "needle_output": ""
+    }
+  },
+  "dim7_soak": {
+    "duration_s": 100.2,
+    "completed": 19,
+    "errors": 0,
+    "median_per_user_tps": 18.59,
+    "swap_min_mb": 6098.38,
+    "swap_max_mb": 6524.62
+  },
+  "swap_end_mb": 6183.12
+}
